@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="shortcut icon" href="./rocket-12242.svg" type="image/x-icon">
+    <title>Explorador del Sistema Solar</title>
+    <style type="text/tailwindcss">
+        @import "tailwindcss"; 
+    </style>
+</head>
+
+<body
+    class="bg-gradient-to-br from-[#000000] via-[#14213d] to-[#fca311] flex items-center justify-center min-h-screen p-4">
+
+    <div
+        class="bg-[#14213d] border-4 border-[#fca311] p-8 rounded-3xl w-full max-w-lg shadow-[0_0_30px_rgba(252,163,17,0.2)]">
+        <h2 class="text-3xl font-black text-[#fca311] mb-6 text-center uppercase tracking-tighter italic">🚀 Misión:
+            Planetas</h2>
+
+        <div class="space-y-6">
+            <div class="bg-[#000000] p-6 rounded-2xl border border-[#fca311]/30">
+                <p class="text-[#fca311] text-xs font-bold uppercase tracking-widest mb-4">Registro de Navegación:</p>
+                <ul id="lista-planetas" class="text-white space-y-2 font-mono italic">
+                    <li class="text-slate-500">Esperando ejecución...</li>
+                </ul>
+            </div>
+
+            <button onclick="explorar()"
+                class="w-full bg-[#fca311] hover:bg-[#e59400] text-[#000000] font-black py-4 rounded-xl transition-all active:scale-95 uppercase tracking-widest shadow-lg">
+                Lanzar Exploración
+            </button>
+        </div>
+
+        <p id="mensaje" class="mt-6 text-center text-sm text-[#fca311]/70 italic">
+            Revisa la consola (F12) para ver la iteración for-of.
+        </p>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
